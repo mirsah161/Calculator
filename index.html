@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="flex items-center justify-center h-screen">
+        <div class="bg-gray-400 w-100 p-5 shadow-2xl rounded-2xl">
+            <div id="display" class="font-[Inter] w-full bg-slate-900 h-16 mb-3 text-white flex items-end justify-end text-4xl p-2 font-semibold">
+                </div>
+            <div
+                class="font-[Roboto] grid grid-cols-4 gap-3 [&>*]:p-3 [&>*]:bg-gray-800 [&>*]:flex [&>*]:justify-center [&>*]:items-center text-white text-2xl font-bold">
+                <div onclick="displayData('7')">7</div>
+                <div onclick="displayData('8')">8</div>
+                <div onclick="displayData('9')">9</div>
+                <div onclick="displayData('/')">/</div>
+                <div onclick="displayData('4')">4</div>
+                <div onclick="displayData('5')">5</div>
+                <div onclick="displayData('6')">6</div>
+                <div onclick="displayData('*')">*</div>
+                <div onclick="displayData('1')">1</div>
+                <div onclick="displayData('2')">2</div>
+                <div onclick="displayData('3')">3</div>
+                <div onclick="displayData('-')">-</div>
+                <div onclick="displayData('0')">0</div>
+                <div onclick="clearAll()">C</div>
+                <div onclick="displayData('+')">+</div>
+                <div onclick="showResult()">=</div>
+                <div onclick="singleRemove()">x</div>
+            </div>
+        </div>
+    </div>
+</body>
+
+<script src="./script.js"></script>
+</html>
